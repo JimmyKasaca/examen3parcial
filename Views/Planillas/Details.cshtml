@@ -1,0 +1,80 @@
+@model Planilla
+@{
+    ViewData["Title"] = "Planilla " + Model.Periodo;
+    var esAdmin = User.IsInRole(Roles.Administrador);
+    var puedeGenerar = esAdmin || User.IsInRole(Roles.Planillero);
+}
+<h1>Planilla @Model.Periodo <span class="estado @Model.Estado.ToString().ToLowerInvariant()">@Model.Estado</span></h1>
+<p class="nota">Planilla #@Model.Id. Generada el @Model.FechaGeneracion.ToString("dd/MM/yyyy HH:mm"). Empleados: @Model.Detalles.Count.</p>
+
+<div class="acciones">
+    @if (Model.Estado == EstadoPlanilla.Borrador && puedeGenerar)
+    {
+        <form asp-action="Recalcular" asp-route-id="@Model.Id" method="post"><button type="submit">Recalcular</button></form>
+    }
+    @if (Model.Estado == EstadoPlanilla.Borrador && esAdmin)
+    {
+        <form asp-action="Aprobar" asp-route-id="@Model.Id" method="post"><button type="submit">Aprobar</button></form>
+    }
+    @if (Model.Estado == EstadoPlanilla.Aprobada && esAdmin)
+    {
+        <form asp-action="Pagar" asp-route-id="@Model.Id" method="post"><button type="submit">Pagar</button></form>
+    }
+    @if (Model.Estado != EstadoPlanilla.Anulada && esAdmin)
+    {
+        <form asp-action="Anular" asp-route-id="@Model.Id" method="post"><button type="submit" class="peligro">Anular</button></form>
+    }
+    <a asp-action="Index">Volver a planillas</a>
+</div>
+
+<div class="tabla-ancha">
+<table class="compacta">
+    <thead>
+        <tr>
+            <th>Codigo</th><th>Empleado</th><th>Departamento</th>
+            <th class="num">Salario</th><th class="num">Dias</th><th class="num">Devengado</th>
+            <th class="num">Horas extra</th><th class="num">Ajustes</th><th class="num">Total ingresos</th>
+            <th class="num">IHSS</th><th class="num">RAP</th><th class="num">ISR</th>
+            <th class="num">Prestamos</th><th class="num">Otras ded.</th><th class="num">Total ded.</th>
+            <th class="num">Neto</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var d in Model.Detalles)
+        {
+            <tr>
+                <td>@d.CodigoEmpleado</td><td>@d.NombreEmpleado</td><td>@d.Departamento</td>
+                <td class="num">@d.SalarioMensual.ToString("N2")</td>
+                <td class="num">@d.DiasTrabajados</td>
+                <td class="num">@d.SalarioDevengado.ToString("N2")</td>
+                <td class="num">@d.HorasExtra.ToString("N2")</td>
+                <td class="num">@d.Ajustes.ToString("N2")</td>
+                <td class="num">@d.TotalIngresos.ToString("N2")</td>
+                <td class="num">@d.Ihss.ToString("N2")</td>
+                <td class="num">@d.Rap.ToString("N2")</td>
+                <td class="num">@d.Isr.ToString("N2")</td>
+                <td class="num">@d.Prestamos.ToString("N2")</td>
+                <td class="num">@d.OtrasDeducciones.ToString("N2")</td>
+                <td class="num">@d.TotalDeducciones.ToString("N2")</td>
+                <td class="num"><strong>@d.Neto.ToString("N2")</strong></td>
+            </tr>
+        }
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="5">Totales</td>
+            <td class="num">@Model.Detalles.Sum(d => d.SalarioDevengado).ToString("N2")</td>
+            <td class="num">@Model.Detalles.Sum(d => d.HorasExtra).ToString("N2")</td>
+            <td class="num">@Model.Detalles.Sum(d => d.Ajustes).ToString("N2")</td>
+            <td class="num">@Model.Detalles.Sum(d => d.TotalIngresos).ToString("N2")</td>
+            <td class="num">@Model.Detalles.Sum(d => d.Ihss).ToString("N2")</td>
+            <td class="num">@Model.Detalles.Sum(d => d.Rap).ToString("N2")</td>
+            <td class="num">@Model.Detalles.Sum(d => d.Isr).ToString("N2")</td>
+            <td class="num">@Model.Detalles.Sum(d => d.Prestamos).ToString("N2")</td>
+            <td class="num">@Model.Detalles.Sum(d => d.OtrasDeducciones).ToString("N2")</td>
+            <td class="num">@Model.Detalles.Sum(d => d.TotalDeducciones).ToString("N2")</td>
+            <td class="num">@Model.Detalles.Sum(d => d.Neto).ToString("N2")</td>
+        </tr>
+    </tfoot>
+</table>
+</div>

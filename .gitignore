@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+nomina.db
+nomina.db-shm
+nomina.db-wal
+escenario.txt

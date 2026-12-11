@@ -1,0 +1,46 @@
+@model ParametrosViewModel
+@{
+    ViewData["Title"] = "Parametros";
+    var esAdmin = User.IsInRole(Roles.Administrador);
+}
+<h1>Parametros de nomina</h1>
+<p class="nota">Son los valores con los que trabaja este sistema. Para el examen cuentan estos valores, no los que encuentre en otra fuente.</p>
+<form asp-action="Guardar" method="post" class="formulario angosto">
+    <label asp-for="Parametros.TechoIhss"></label>
+    <input name="Parametros.TechoIhss" type="number" step="0.01" min="0" value="@Model.Parametros.TechoIhss.ToString("0.00")" disabled="@(!esAdmin)" />
+    <label asp-for="Parametros.TasaIhssEm"></label>
+    <input name="Parametros.TasaIhssEm" type="number" step="0.01" min="0" value="@Model.Parametros.TasaIhssEm.ToString("0.00")" disabled="@(!esAdmin)" />
+    <label asp-for="Parametros.TasaIhssIvm"></label>
+    <input name="Parametros.TasaIhssIvm" type="number" step="0.01" min="0" value="@Model.Parametros.TasaIhssIvm.ToString("0.00")" disabled="@(!esAdmin)" />
+    <label asp-for="Parametros.TasaRap"></label>
+    <input name="Parametros.TasaRap" type="number" step="0.01" min="0" value="@Model.Parametros.TasaRap.ToString("0.00")" disabled="@(!esAdmin)" />
+    <label asp-for="Parametros.RecargoDiurna"></label>
+    <input name="Parametros.RecargoDiurna" type="number" step="0.01" min="0" value="@Model.Parametros.RecargoDiurna.ToString("0.00")" disabled="@(!esAdmin)" />
+    <label asp-for="Parametros.RecargoMixta"></label>
+    <input name="Parametros.RecargoMixta" type="number" step="0.01" min="0" value="@Model.Parametros.RecargoMixta.ToString("0.00")" disabled="@(!esAdmin)" />
+    <label asp-for="Parametros.RecargoNocturna"></label>
+    <input name="Parametros.RecargoNocturna" type="number" step="0.01" min="0" value="@Model.Parametros.RecargoNocturna.ToString("0.00")" disabled="@(!esAdmin)" />
+    <label asp-for="Parametros.GastosMedicos"></label>
+    <input name="Parametros.GastosMedicos" type="number" step="0.01" min="0" value="@Model.Parametros.GastosMedicos.ToString("0.00")" disabled="@(!esAdmin)" />
+    @if (esAdmin)
+    {
+        <button type="submit">Guardar parametros</button>
+    }
+</form>
+
+<h2>Tabla progresiva del ISR (renta neta gravable anual)</h2>
+<table class="angosta">
+    <thead>
+        <tr><th>Tramo</th><th class="num">Hasta (L)</th><th class="num">Tasa (%)</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var tramo in Model.Tramos)
+        {
+            <tr>
+                <td>@tramo.Orden</td>
+                <td class="num">@(tramo.Hasta?.ToString("N2") ?? "En adelante")</td>
+                <td class="num">@tramo.Tasa.ToString("0.##")</td>
+            </tr>
+        }
+    </tbody>
+</table>

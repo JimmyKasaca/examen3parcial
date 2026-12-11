@@ -1,0 +1,34 @@
+@model List<Empleado>
+@{
+    ViewData["Title"] = "Empleados";
+}
+<h1>Empleados</h1>
+@if (User.IsInRole(Roles.Administrador))
+{
+    <p><a class="boton" asp-action="Create">Nuevo empleado</a></p>
+}
+<table>
+    <thead>
+        <tr><th>Codigo</th><th>Nombre</th><th>Departamento</th><th>Puesto</th><th class="num">Salario mensual</th><th>Ingreso</th><th>Baja</th><th></th></tr>
+    </thead>
+    <tbody>
+        @foreach (var empleado in Model)
+        {
+            <tr>
+                <td>@empleado.Codigo</td>
+                <td>@empleado.Nombre</td>
+                <td>@empleado.Departamento?.Nombre</td>
+                <td>@empleado.Puesto</td>
+                <td class="num">@empleado.SalarioMensual.ToString("N2")</td>
+                <td>@empleado.FechaIngreso.ToString("dd/MM/yyyy")</td>
+                <td>@(empleado.FechaBaja?.ToString("dd/MM/yyyy") ?? "")</td>
+                <td>
+                    @if (User.IsInRole(Roles.Administrador))
+                    {
+                        <a asp-action="Edit" asp-route-id="@empleado.Id">Editar</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

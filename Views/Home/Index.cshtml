@@ -1,0 +1,47 @@
+@model InicioViewModel
+@{
+    ViewData["Title"] = "Inicio";
+}
+<h1>Inicio</h1>
+<div class="tarjetas">
+    <div class="tarjeta"><span>Escenario cargado</span><strong>@Model.Escenario</strong></div>
+    <div class="tarjeta"><span>Empleados sin fecha de baja</span><strong>@Model.EmpleadosVigentes</strong></div>
+    <div class="tarjeta"><span>Prestamos con saldo</span><strong>@Model.PrestamosConSaldo</strong></div>
+    <div class="tarjeta"><span>Horas extra sin aprobar</span><strong>@Model.HorasExtraPendientes</strong></div>
+</div>
+
+<h2>Planillas</h2>
+<table>
+    <thead>
+        <tr><th>Periodo</th><th>Estado</th><th class="num">Total ingresos</th><th class="num">Total deducciones</th><th class="num">Total neto</th><th></th></tr>
+    </thead>
+    <tbody>
+        @foreach (var planilla in Model.Planillas)
+        {
+            <tr>
+                <td>@planilla.Periodo</td>
+                <td><span class="estado @planilla.Estado.ToString().ToLowerInvariant()">@planilla.Estado</span></td>
+                <td class="num">@planilla.TotalIngresos.ToString("N2")</td>
+                <td class="num">@planilla.TotalDeducciones.ToString("N2")</td>
+                <td class="num">@planilla.TotalNeto.ToString("N2")</td>
+                <td><a asp-controller="Planillas" asp-action="Details" asp-route-id="@planilla.Id">Ver</a></td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (User.IsInRole(Roles.Administrador))
+{
+    <h2>Datos del examen</h2>
+    <p>Carga los datos iniciales del escenario elegido: empleados, horas extra, ausencias, prestamos, ajustes, parametros y planillas. Se pierden los cambios hechos en los datos; el codigo no cambia.</p>
+    <form asp-action="Restaurar" method="post" class="fila-form" onsubmit="return confirm('Se perderan los cambios hechos en los datos. Continuar?');">
+        <label for="escenario">Escenario</label>
+        <select id="escenario" name="escenario">
+            @for (var i = 1; i <= NominaUnicah.Datos.SemillaExamen.TotalEscenarios; i++)
+            {
+                <option value="@i" selected="@(i == Model.Escenario)">@i</option>
+            }
+        </select>
+        <button type="submit" class="peligro">Cargar escenario</button>
+    </form>
+}

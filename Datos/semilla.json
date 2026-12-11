@@ -1,0 +1,1599 @@
+{
+ "parametros": {
+  "techoIhss": 11903.13,
+  "tasaIhssEm": 2.5,
+  "tasaIhssIvm": 2.5,
+  "tasaRap": 1.5,
+  "recargoDiurna": 25,
+  "recargoMixta": 50,
+  "recargoNocturna": 75,
+  "gastosMedicos": 40000
+ },
+ "tramosIsr": [
+  {
+   "id": 1,
+   "orden": 1,
+   "hasta": 228324.32,
+   "tasa": 0
+  },
+  {
+   "id": 2,
+   "orden": 2,
+   "hasta": 348154.1,
+   "tasa": 15
+  },
+  {
+   "id": 3,
+   "orden": 3,
+   "hasta": 809660.75,
+   "tasa": 20
+  },
+  {
+   "id": 4,
+   "orden": 4,
+   "hasta": null,
+   "tasa": 25
+  }
+ ],
+ "departamentos": [
+  {
+   "id": 1,
+   "nombre": "Administración"
+  },
+  {
+   "id": 2,
+   "nombre": "Ventas"
+  },
+  {
+   "id": 3,
+   "nombre": "Operaciones"
+  },
+  {
+   "id": 4,
+   "nombre": "Tecnología"
+  },
+  {
+   "id": 5,
+   "nombre": "Finanzas"
+  },
+  {
+   "id": 6,
+   "nombre": "Logística"
+  }
+ ],
+ "empleados": [
+  {
+   "id": 1,
+   "codigo": "E-001",
+   "nombre": "Ana Castellanos Mejía",
+   "departamentoId": 1,
+   "puesto": "Recepcionista",
+   "salarioMensual": 72500,
+   "fechaIngreso": "2015-05-04",
+   "fechaBaja": null
+  },
+  {
+   "id": 2,
+   "codigo": "E-002",
+   "nombre": "Iris Padilla Bonilla",
+   "departamentoId": 2,
+   "puesto": "Ejecutivo de ventas",
+   "salarioMensual": 51500,
+   "fechaIngreso": "2025-09-17",
+   "fechaBaja": null
+  },
+  {
+   "id": 3,
+   "codigo": "E-003",
+   "nombre": "Patricia Aguilar Juárez",
+   "departamentoId": 3,
+   "puesto": "Técnico de mantenimiento",
+   "salarioMensual": 64900,
+   "fechaIngreso": "2017-05-23",
+   "fechaBaja": null
+  },
+  {
+   "id": 4,
+   "codigo": "E-004",
+   "nombre": "Denis Quintanilla Cáceres",
+   "departamentoId": 4,
+   "puesto": "Desarrollador",
+   "salarioMensual": 12800,
+   "fechaIngreso": "2017-06-27",
+   "fechaBaja": null
+  },
+  {
+   "id": 5,
+   "codigo": "E-005",
+   "nombre": "Jorge Leiva Bonilla",
+   "departamentoId": 5,
+   "puesto": "Gerente financiero",
+   "salarioMensual": 16900,
+   "fechaIngreso": "2018-05-16",
+   "fechaBaja": null
+  },
+  {
+   "id": 6,
+   "codigo": "E-006",
+   "nombre": "Nelson Leiva Interiano",
+   "departamentoId": 6,
+   "puesto": "Motorista",
+   "salarioMensual": 14600,
+   "fechaIngreso": "2021-12-06",
+   "fechaBaja": null
+  },
+  {
+   "id": 7,
+   "codigo": "E-007",
+   "nombre": "Allan Henríquez Banegas",
+   "departamentoId": 1,
+   "puesto": "Gerente general",
+   "salarioMensual": 31900,
+   "fechaIngreso": "2022-09-17",
+   "fechaBaja": null
+  },
+  {
+   "id": 8,
+   "codigo": "E-008",
+   "nombre": "Ramón Henríquez Turcios",
+   "departamentoId": 2,
+   "puesto": "Asesor de tienda",
+   "salarioMensual": 46800.25,
+   "fechaIngreso": "2024-06-13",
+   "fechaBaja": null
+  },
+  {
+   "id": 9,
+   "codigo": "E-009",
+   "nombre": "Fernando Pineda Umaña",
+   "departamentoId": 3,
+   "puesto": "Supervisor de turno",
+   "salarioMensual": 36200,
+   "fechaIngreso": "2018-04-22",
+   "fechaBaja": null
+  },
+  {
+   "id": 10,
+   "codigo": "E-010",
+   "nombre": "Cristian Alvarado Interiano",
+   "departamentoId": 4,
+   "puesto": "Arquitecto de software",
+   "salarioMensual": 11750.5,
+   "fechaIngreso": "2023-08-25",
+   "fechaBaja": null
+  },
+  {
+   "id": 11,
+   "codigo": "E-011",
+   "nombre": "Josué Alvarado Chávez",
+   "departamentoId": 5,
+   "puesto": "Contador",
+   "salarioMensual": 22300,
+   "fechaIngreso": "2018-12-11",
+   "fechaBaja": null
+  },
+  {
+   "id": 12,
+   "codigo": "E-012",
+   "nombre": "Rosa Oseguera Juárez",
+   "departamentoId": 6,
+   "puesto": "Despachador",
+   "salarioMensual": 23480.5,
+   "fechaIngreso": "2017-11-12",
+   "fechaBaja": null
+  },
+  {
+   "id": 13,
+   "codigo": "E-013",
+   "nombre": "Lucía Mejía Erazo",
+   "departamentoId": 1,
+   "puesto": "Asistente administrativo",
+   "salarioMensual": 25750,
+   "fechaIngreso": "2017-10-08",
+   "fechaBaja": null
+  },
+  {
+   "id": 14,
+   "codigo": "E-014",
+   "nombre": "Josué Interiano Ordóñez",
+   "departamentoId": 2,
+   "puesto": "Gerente comercial",
+   "salarioMensual": 11200,
+   "fechaIngreso": "2014-10-27",
+   "fechaBaja": null
+  },
+  {
+   "id": 15,
+   "codigo": "E-015",
+   "nombre": "Julio Velásquez Zúniga",
+   "departamentoId": 3,
+   "puesto": "Técnico de mantenimiento",
+   "salarioMensual": 86750,
+   "fechaIngreso": "2017-06-08",
+   "fechaBaja": null
+  },
+  {
+   "id": 16,
+   "codigo": "E-016",
+   "nombre": "Jorge Yanes Bonilla",
+   "departamentoId": 4,
+   "puesto": "Analista de soporte",
+   "salarioMensual": 26900,
+   "fechaIngreso": "2023-07-12",
+   "fechaBaja": null
+  },
+  {
+   "id": 17,
+   "codigo": "E-017",
+   "nombre": "Ramón Henríquez Bonilla",
+   "departamentoId": 5,
+   "puesto": "Auxiliar contable",
+   "salarioMensual": 69400,
+   "fechaIngreso": "2017-09-10",
+   "fechaBaja": null
+  },
+  {
+   "id": 18,
+   "codigo": "E-018",
+   "nombre": "Tania Sabillón Núñez",
+   "departamentoId": 6,
+   "puesto": "Jefe de logística",
+   "salarioMensual": 58200,
+   "fechaIngreso": "2022-04-15",
+   "fechaBaja": null
+  },
+  {
+   "id": 19,
+   "codigo": "E-019",
+   "nombre": "Yessenia Henríquez Turcios",
+   "departamentoId": 1,
+   "puesto": "Asistente administrativo",
+   "salarioMensual": 22900,
+   "fechaIngreso": "2022-07-26",
+   "fechaBaja": null
+  },
+  {
+   "id": 20,
+   "codigo": "E-020",
+   "nombre": "Marvin Rosales Murillo",
+   "departamentoId": 2,
+   "puesto": "Supervisor de ventas",
+   "salarioMensual": 29800,
+   "fechaIngreso": "2023-03-21",
+   "fechaBaja": null
+  },
+  {
+   "id": 21,
+   "codigo": "E-021",
+   "nombre": "Denis Interiano Fúnez",
+   "departamentoId": 3,
+   "puesto": "Operario",
+   "salarioMensual": 95000,
+   "fechaIngreso": "2015-07-11",
+   "fechaBaja": null
+  },
+  {
+   "id": 22,
+   "codigo": "E-022",
+   "nombre": "Edgar Leiva Rosales",
+   "departamentoId": 4,
+   "puesto": "Administrador de sistemas",
+   "salarioMensual": 18000,
+   "fechaIngreso": "2016-01-21",
+   "fechaBaja": null
+  },
+  {
+   "id": 23,
+   "codigo": "E-023",
+   "nombre": "Sandra Rivera Castellanos",
+   "departamentoId": 5,
+   "puesto": "Gerente financiero",
+   "salarioMensual": 19950,
+   "fechaIngreso": "2021-09-10",
+   "fechaBaja": null
+  },
+  {
+   "id": 24,
+   "codigo": "E-024",
+   "nombre": "Carlos Lagos Galeano",
+   "departamentoId": 6,
+   "puesto": "Motorista",
+   "salarioMensual": 12500,
+   "fechaIngreso": "2025-01-12",
+   "fechaBaja": null
+  },
+  {
+   "id": 25,
+   "codigo": "E-025",
+   "nombre": "Luis Bonilla Chávez",
+   "departamentoId": 1,
+   "puesto": "Auxiliar de archivo",
+   "salarioMensual": 78300,
+   "fechaIngreso": "2017-09-10",
+   "fechaBaja": null
+  },
+  {
+   "id": 26,
+   "codigo": "E-026",
+   "nombre": "Reina Padilla Interiano",
+   "departamentoId": 2,
+   "puesto": "Supervisor de ventas",
+   "salarioMensual": 15875.75,
+   "fechaIngreso": "2023-01-09",
+   "fechaBaja": null
+  },
+  {
+   "id": 27,
+   "codigo": "E-027",
+   "nombre": "Fernando Pineda Lagos",
+   "departamentoId": 3,
+   "puesto": "Jefe de operaciones",
+   "salarioMensual": 17450,
+   "fechaIngreso": "2020-09-22",
+   "fechaBaja": null
+  },
+  {
+   "id": 28,
+   "codigo": "E-028",
+   "nombre": "Carlos Yanes Chávez",
+   "departamentoId": 4,
+   "puesto": "Analista de soporte",
+   "salarioMensual": 27300,
+   "fechaIngreso": "2025-03-24",
+   "fechaBaja": null
+  },
+  {
+   "id": 29,
+   "codigo": "E-029",
+   "nombre": "Nelson Chávez Núñez",
+   "departamentoId": 5,
+   "puesto": "Auxiliar contable",
+   "salarioMensual": 19300,
+   "fechaIngreso": "2022-09-10",
+   "fechaBaja": null
+  },
+  {
+   "id": 30,
+   "codigo": "E-030",
+   "nombre": "Andrés Cáceres Mejía",
+   "departamentoId": 6,
+   "puesto": "Bodeguero",
+   "salarioMensual": 28450,
+   "fechaIngreso": "2016-08-04",
+   "fechaBaja": null
+  },
+  {
+   "id": 31,
+   "codigo": "E-031",
+   "nombre": "Óscar Zúniga Henríquez",
+   "departamentoId": 1,
+   "puesto": "Asistente administrativo",
+   "salarioMensual": 39750,
+   "fechaIngreso": "2017-03-13",
+   "fechaBaja": null
+  },
+  {
+   "id": 32,
+   "codigo": "E-032",
+   "nombre": "Cristian Henríquez Rivera",
+   "departamentoId": 2,
+   "puesto": "Ejecutivo de ventas",
+   "salarioMensual": 18437.5,
+   "fechaIngreso": "2020-05-21",
+   "fechaBaja": null
+  },
+  {
+   "id": 33,
+   "codigo": "E-033",
+   "nombre": "Luis Núñez Erazo",
+   "departamentoId": 3,
+   "puesto": "Jefe de operaciones",
+   "salarioMensual": 30650,
+   "fechaIngreso": "2021-08-13",
+   "fechaBaja": null
+  },
+  {
+   "id": 34,
+   "codigo": "E-034",
+   "nombre": "Sofía Rosales Matute",
+   "departamentoId": 4,
+   "puesto": "Desarrollador",
+   "salarioMensual": 24600,
+   "fechaIngreso": "2019-03-25",
+   "fechaBaja": null
+  },
+  {
+   "id": 35,
+   "codigo": "E-035",
+   "nombre": "Yessenia Pineda Velásquez",
+   "departamentoId": 5,
+   "puesto": "Contador",
+   "salarioMensual": 15200,
+   "fechaIngreso": "2021-02-26",
+   "fechaBaja": null
+  },
+  {
+   "id": 36,
+   "codigo": "E-036",
+   "nombre": "Sandra Sabillón Irías",
+   "departamentoId": 6,
+   "puesto": "Jefe de logística",
+   "salarioMensual": 13400,
+   "fechaIngreso": "2018-12-17",
+   "fechaBaja": null
+  },
+  {
+   "id": 37,
+   "codigo": "E-037",
+   "nombre": "Carlos Matute Chávez",
+   "departamentoId": 1,
+   "puesto": "Asistente administrativo",
+   "salarioMensual": 9800,
+   "fechaIngreso": "2021-05-16",
+   "fechaBaja": null
+  },
+  {
+   "id": 38,
+   "codigo": "E-038",
+   "nombre": "Ana Lagos Chávez",
+   "departamentoId": 2,
+   "puesto": "Asesor de tienda",
+   "salarioMensual": 42300,
+   "fechaIngreso": "2018-05-23",
+   "fechaBaja": null
+  },
+  {
+   "id": 39,
+   "codigo": "E-039",
+   "nombre": "Elmer Zúniga Cáceres",
+   "departamentoId": 3,
+   "puesto": "Jefe de operaciones",
+   "salarioMensual": 33500,
+   "fechaIngreso": "2023-07-22",
+   "fechaBaja": null
+  },
+  {
+   "id": 40,
+   "codigo": "E-040",
+   "nombre": "Ana Castellanos Interiano",
+   "departamentoId": 4,
+   "puesto": "Desarrollador",
+   "salarioMensual": 16200,
+   "fechaIngreso": "2022-06-25",
+   "fechaBaja": null
+  },
+  {
+   "id": 41,
+   "codigo": "E-041",
+   "nombre": "Darwin Interiano Cáceres",
+   "departamentoId": 5,
+   "puesto": "Auxiliar contable",
+   "salarioMensual": 13950,
+   "fechaIngreso": "2021-07-26",
+   "fechaBaja": null
+  },
+  {
+   "id": 42,
+   "codigo": "E-042",
+   "nombre": "Luis Matute Rosales",
+   "departamentoId": 6,
+   "puesto": "Jefe de logística",
+   "salarioMensual": 21250,
+   "fechaIngreso": "2015-10-12",
+   "fechaBaja": null
+  },
+  {
+   "id": 43,
+   "codigo": "E-043",
+   "nombre": "Dunia Padilla Erazo",
+   "departamentoId": 1,
+   "puesto": "Auxiliar de archivo",
+   "salarioMensual": 21800,
+   "fechaIngreso": "2026-09-14",
+   "fechaBaja": null
+  },
+  {
+   "id": 44,
+   "codigo": "E-044",
+   "nombre": "Dunia Rivera Pineda",
+   "departamentoId": 2,
+   "puesto": "Asesor de tienda",
+   "salarioMensual": 20500,
+   "fechaIngreso": "2026-09-22",
+   "fechaBaja": null
+  }
+ ],
+ "historia": [
+  {
+   "op": "prestamo",
+   "empleado": "E-011",
+   "texto": "Préstamo personal",
+   "monto": 24000,
+   "cuota": 2000
+  },
+  {
+   "op": "prestamo",
+   "empleado": "E-026",
+   "texto": "Adelanto de salario",
+   "monto": 5400,
+   "cuota": 2000
+  },
+  {
+   "op": "prestamo",
+   "empleado": "E-029",
+   "texto": "Compra de equipo",
+   "monto": 9000,
+   "cuota": 3500
+  },
+  {
+   "op": "prestamo",
+   "empleado": "E-030",
+   "texto": "Préstamo personal",
+   "monto": 15000,
+   "cuota": 2500
+  },
+  {
+   "op": "prestamo",
+   "empleado": "E-004",
+   "texto": "Préstamo de emergencia",
+   "monto": 40000,
+   "cuota": 4500
+  },
+  {
+   "op": "prestamo",
+   "empleado": "E-040",
+   "texto": "Préstamo de vivienda",
+   "monto": 30000,
+   "cuota": 6000
+  },
+  {
+   "op": "prestamo",
+   "empleado": "E-011",
+   "texto": "Compra de electrodoméstico",
+   "monto": 6000,
+   "cuota": 1500
+  },
+  {
+   "op": "prestamo",
+   "empleado": "E-031",
+   "texto": "Préstamo personal",
+   "monto": 10500,
+   "cuota": 3000
+  },
+  {
+   "op": "prestamo",
+   "empleado": "E-014",
+   "texto": "Préstamo de emergencia",
+   "monto": 18000,
+   "cuota": 3600
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-022",
+   "fecha": "2026-09-01",
+   "horas": 1.5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-013",
+   "fecha": "2026-09-02",
+   "horas": 4,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-006",
+   "fecha": "2026-09-04",
+   "horas": 1,
+   "tipo": "Diurna",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-018",
+   "fecha": "2026-09-04",
+   "horas": 4,
+   "tipo": "Mixta",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-040",
+   "fecha": "2026-09-04",
+   "horas": 3.5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-041",
+   "fecha": "2026-09-04",
+   "horas": 1,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-003",
+   "fecha": "2026-09-05",
+   "horas": 4,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-023",
+   "fecha": "2026-09-05",
+   "horas": 4,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-025",
+   "fecha": "2026-09-05",
+   "horas": 4,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-042",
+   "fecha": "2026-09-05",
+   "horas": 5,
+   "tipo": "Diurna",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-025",
+   "fecha": "2026-09-07",
+   "horas": 2.5,
+   "tipo": "Diurna",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-038",
+   "fecha": "2026-09-07",
+   "horas": 1,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-039",
+   "fecha": "2026-09-07",
+   "horas": 5,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-034",
+   "fecha": "2026-09-09",
+   "horas": 6,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-002",
+   "fecha": "2026-09-16",
+   "horas": 4,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-003",
+   "fecha": "2026-09-19",
+   "horas": 3,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-012",
+   "fecha": "2026-09-21",
+   "horas": 1,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-020",
+   "fecha": "2026-09-21",
+   "horas": 4,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-013",
+   "fecha": "2026-09-23",
+   "horas": 1,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-039",
+   "fecha": "2026-09-23",
+   "horas": 1,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-002",
+   "fecha": "2026-09-24",
+   "horas": 6,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-009",
+   "fecha": "2026-09-25",
+   "horas": 1,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-020",
+   "fecha": "2026-09-25",
+   "horas": 3,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-031",
+   "fecha": "2026-09-28",
+   "horas": 2,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-012",
+   "fecha": "2026-09-30",
+   "horas": 3,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-030",
+   "fecha": "2026-09-30",
+   "horas": 2.5,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "ausencia",
+   "empleado": "E-041",
+   "fecha": "2026-09-08",
+   "dias": 2,
+   "conGoce": false
+  },
+  {
+   "op": "ausencia",
+   "empleado": "E-012",
+   "fecha": "2026-09-17",
+   "dias": 1,
+   "conGoce": false
+  },
+  {
+   "op": "ausencia",
+   "empleado": "E-007",
+   "fecha": "2026-09-21",
+   "dias": 3,
+   "conGoce": true
+  },
+  {
+   "op": "generar",
+   "anio": 2026,
+   "mes": 9
+  },
+  {
+   "op": "aprobar",
+   "anio": 2026,
+   "mes": 9
+  },
+  {
+   "op": "pagar",
+   "anio": 2026,
+   "mes": 9
+  },
+  {
+   "op": "traslado",
+   "empleado": "E-027",
+   "departamento": "Finanzas"
+  },
+  {
+   "op": "traslado",
+   "empleado": "E-016",
+   "departamento": "Logística"
+  },
+  {
+   "op": "traslado",
+   "empleado": "E-002",
+   "departamento": "Tecnología"
+  },
+  {
+   "op": "salario",
+   "empleado": "E-042",
+   "salario": 23750
+  },
+  {
+   "op": "salario",
+   "empleado": "E-006",
+   "salario": 16400
+  },
+  {
+   "op": "salario",
+   "empleado": "E-039",
+   "salario": 37900.5
+  },
+  {
+   "op": "baja",
+   "empleado": "E-022",
+   "fecha": "2026-10-17"
+  },
+  {
+   "op": "alta",
+   "empleado": "E-045",
+   "nombre": "Brenda Portillo Maradiaga",
+   "departamento": "Ventas",
+   "puesto": "Asesor de tienda",
+   "salario": 14300,
+   "fecha": "2026-10-06"
+  },
+  {
+   "op": "alta",
+   "empleado": "E-046",
+   "nombre": "Gerson Amador Reyes",
+   "departamento": "Tecnología",
+   "puesto": "Desarrollador",
+   "salario": 34500,
+   "fecha": "2026-10-20"
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-002",
+   "fecha": "2026-10-02",
+   "horas": 5,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-004",
+   "fecha": "2026-10-02",
+   "horas": 2,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-012",
+   "fecha": "2026-10-03",
+   "horas": 1.5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-016",
+   "fecha": "2026-10-05",
+   "horas": 1.5,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-019",
+   "fecha": "2026-10-05",
+   "horas": 3.5,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-008",
+   "fecha": "2026-10-06",
+   "horas": 3,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-026",
+   "fecha": "2026-10-07",
+   "horas": 2.5,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-032",
+   "fecha": "2026-10-08",
+   "horas": 6,
+   "tipo": "Mixta",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-017",
+   "fecha": "2026-10-09",
+   "horas": 4,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-019",
+   "fecha": "2026-10-09",
+   "horas": 4,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-040",
+   "fecha": "2026-10-10",
+   "horas": 1,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-007",
+   "fecha": "2026-10-12",
+   "horas": 2,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-030",
+   "fecha": "2026-10-12",
+   "horas": 1,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-028",
+   "fecha": "2026-10-13",
+   "horas": 1,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-028",
+   "fecha": "2026-10-14",
+   "horas": 2,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-024",
+   "fecha": "2026-10-16",
+   "horas": 4,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-044",
+   "fecha": "2026-10-16",
+   "horas": 5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-031",
+   "fecha": "2026-10-17",
+   "horas": 2.5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-024",
+   "fecha": "2026-10-19",
+   "horas": 1.5,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-037",
+   "fecha": "2026-10-20",
+   "horas": 5,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-024",
+   "fecha": "2026-10-21",
+   "horas": 2.5,
+   "tipo": "Diurna",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-031",
+   "fecha": "2026-10-21",
+   "horas": 5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-001",
+   "fecha": "2026-10-26",
+   "horas": 5,
+   "tipo": "Diurna",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-042",
+   "fecha": "2026-10-30",
+   "horas": 1,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "ausencia",
+   "empleado": "E-024",
+   "fecha": "2026-10-13",
+   "dias": 1,
+   "conGoce": false
+  },
+  {
+   "op": "ausencia",
+   "empleado": "E-020",
+   "fecha": "2026-10-26",
+   "dias": 2,
+   "conGoce": false
+  },
+  {
+   "op": "generar",
+   "anio": 2026,
+   "mes": 10
+  },
+  {
+   "op": "anular",
+   "anio": 2026,
+   "mes": 10
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-006",
+   "fecha": "2026-10-14",
+   "horas": 1.5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-043",
+   "fecha": "2026-10-15",
+   "horas": 4,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-026",
+   "fecha": "2026-10-16",
+   "horas": 3,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-030",
+   "fecha": "2026-10-17",
+   "horas": 2.5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-002",
+   "fecha": "2026-10-29",
+   "horas": 5,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-002",
+   "fecha": "2026-10-31",
+   "horas": 3.5,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-006",
+   "fecha": "2026-10-31",
+   "horas": 6,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "ajuste",
+   "empleado": "E-023",
+   "anio": 2026,
+   "mes": 10,
+   "monto": 1500,
+   "texto": "Horas no pagadas en septiembre"
+  },
+  {
+   "op": "ajuste",
+   "empleado": "E-013",
+   "anio": 2026,
+   "mes": 10,
+   "monto": -800,
+   "texto": "Pago en exceso en septiembre"
+  },
+  {
+   "op": "generar",
+   "anio": 2026,
+   "mes": 10
+  },
+  {
+   "op": "aprobar",
+   "anio": 2026,
+   "mes": 10
+  },
+  {
+   "op": "pagar",
+   "anio": 2026,
+   "mes": 10
+  },
+  {
+   "op": "traslado",
+   "empleado": "E-019",
+   "departamento": "Operaciones"
+  },
+  {
+   "op": "traslado",
+   "empleado": "E-009",
+   "departamento": "Finanzas"
+  },
+  {
+   "op": "salario",
+   "empleado": "E-028",
+   "salario": 30200
+  },
+  {
+   "op": "salario",
+   "empleado": "E-003",
+   "salario": 71800
+  },
+  {
+   "op": "alta",
+   "empleado": "E-047",
+   "nombre": "Melissa Cruz Sarmiento",
+   "departamento": "Finanzas",
+   "puesto": "Auxiliar contable",
+   "salario": 17800,
+   "fecha": "2026-11-10"
+  },
+  {
+   "op": "baja",
+   "empleado": "E-044",
+   "fecha": "2026-11-21"
+  },
+  {
+   "op": "prestamo",
+   "empleado": "E-034",
+   "texto": "Préstamo personal",
+   "monto": 12000,
+   "cuota": 3000
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-018",
+   "fecha": "2026-11-01",
+   "horas": 3.5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-003",
+   "fecha": "2026-11-03",
+   "horas": 2.5,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-020",
+   "fecha": "2026-11-04",
+   "horas": 6,
+   "tipo": "Diurna",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-026",
+   "fecha": "2026-11-07",
+   "horas": 5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-037",
+   "fecha": "2026-11-07",
+   "horas": 5,
+   "tipo": "Diurna",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-020",
+   "fecha": "2026-11-08",
+   "horas": 4,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-036",
+   "fecha": "2026-11-09",
+   "horas": 1.5,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-041",
+   "fecha": "2026-11-15",
+   "horas": 2,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-042",
+   "fecha": "2026-11-16",
+   "horas": 2.5,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-019",
+   "fecha": "2026-11-17",
+   "horas": 5,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-003",
+   "fecha": "2026-11-18",
+   "horas": 1,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-007",
+   "fecha": "2026-11-19",
+   "horas": 6,
+   "tipo": "Mixta",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-023",
+   "fecha": "2026-11-19",
+   "horas": 3,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-038",
+   "fecha": "2026-11-19",
+   "horas": 5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-008",
+   "fecha": "2026-11-20",
+   "horas": 1.5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-044",
+   "fecha": "2026-11-20",
+   "horas": 2.5,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-017",
+   "fecha": "2026-11-22",
+   "horas": 4,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-031",
+   "fecha": "2026-11-22",
+   "horas": 3,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-005",
+   "fecha": "2026-11-24",
+   "horas": 3,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-010",
+   "fecha": "2026-11-24",
+   "horas": 3,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-034",
+   "fecha": "2026-11-25",
+   "horas": 3,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-002",
+   "fecha": "2026-11-26",
+   "horas": 2,
+   "tipo": "Diurna",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-002",
+   "fecha": "2026-11-27",
+   "horas": 2,
+   "tipo": "Diurna",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-025",
+   "fecha": "2026-11-27",
+   "horas": 5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-031",
+   "fecha": "2026-11-27",
+   "horas": 1,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-038",
+   "fecha": "2026-11-27",
+   "horas": 1,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-042",
+   "fecha": "2026-11-27",
+   "horas": 1,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-012",
+   "fecha": "2026-11-28",
+   "horas": 3.5,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-001",
+   "fecha": "2026-11-29",
+   "horas": 3.5,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-028",
+   "fecha": "2026-11-29",
+   "horas": 5,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-028",
+   "fecha": "2026-11-29",
+   "horas": 3,
+   "tipo": "Diurna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-041",
+   "fecha": "2026-11-29",
+   "horas": 3,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "ausencia",
+   "empleado": "E-035",
+   "fecha": "2026-11-05",
+   "dias": 2,
+   "conGoce": false
+  },
+  {
+   "op": "ausencia",
+   "empleado": "E-043",
+   "fecha": "2026-11-12",
+   "dias": 1,
+   "conGoce": true
+  },
+  {
+   "op": "ausencia",
+   "empleado": "E-038",
+   "fecha": "2026-11-18",
+   "dias": 1,
+   "conGoce": false
+  },
+  {
+   "op": "ajuste",
+   "empleado": "E-005",
+   "anio": 2026,
+   "mes": 11,
+   "monto": 950,
+   "texto": "Bono no pagado en octubre"
+  },
+  {
+   "op": "ajuste",
+   "empleado": "E-033",
+   "anio": 2026,
+   "mes": 11,
+   "monto": -1200,
+   "texto": "Devolución de viáticos"
+  },
+  {
+   "op": "generar",
+   "anio": 2026,
+   "mes": 11
+  },
+  {
+   "op": "alta",
+   "empleado": "E-048",
+   "nombre": "Norman Flores Andino",
+   "departamento": "Operaciones",
+   "puesto": "Supervisor de turno",
+   "salario": 26400,
+   "fecha": "2026-12-15"
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-023",
+   "fecha": "2026-12-01",
+   "horas": 3.5,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-025",
+   "fecha": "2026-12-01",
+   "horas": 1.5,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-024",
+   "fecha": "2026-12-04",
+   "horas": 2,
+   "tipo": "Diurna",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-018",
+   "fecha": "2026-12-09",
+   "horas": 6,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-041",
+   "fecha": "2026-12-16",
+   "horas": 2,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-007",
+   "fecha": "2026-12-18",
+   "horas": 3,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-006",
+   "fecha": "2026-12-21",
+   "horas": 5,
+   "tipo": "Mixta",
+   "aprobada": true
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-020",
+   "fecha": "2026-12-24",
+   "horas": 3.5,
+   "tipo": "Diurna",
+   "aprobada": false
+  },
+  {
+   "op": "horaExtra",
+   "empleado": "E-021",
+   "fecha": "2026-12-25",
+   "horas": 6,
+   "tipo": "Nocturna",
+   "aprobada": true
+  },
+  {
+   "op": "ajuste",
+   "empleado": "E-036",
+   "anio": 2026,
+   "mes": 12,
+   "monto": 600,
+   "texto": "Diferencia de noviembre"
+  }
+ ]
+}

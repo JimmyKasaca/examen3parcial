@@ -1,0 +1,44 @@
+@model ReporteDepartamentosViewModel
+@{
+    ViewData["Title"] = "Reporte por departamento";
+}
+<h1>Reporte por departamento</h1>
+<form asp-action="Departamentos" method="get" class="formulario enlinea">
+    <label>Anio <input name="anio" type="number" step="1" value="@Model.Anio" required /></label>
+    <label>Mes <input name="mes" type="number" step="1" min="1" max="12" value="@Model.Mes" required /></label>
+    <button type="submit">Consultar</button>
+</form>
+<h2>Periodo @Model.Anio-@Model.Mes.ToString("D2")</h2>
+@if (Model.Filas.Count == 0)
+{
+    <p>No hay planilla para ese periodo.</p>
+}
+else
+{
+    <table>
+        <thead>
+            <tr><th>Departamento</th><th class="num">Empleados</th><th class="num">Total ingresos</th><th class="num">Total deducciones</th><th class="num">Total neto</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var fila in Model.Filas)
+            {
+                <tr>
+                    <td>@fila.Departamento</td>
+                    <td class="num">@fila.Empleados</td>
+                    <td class="num">@fila.TotalIngresos.ToString("N2")</td>
+                    <td class="num">@fila.TotalDeducciones.ToString("N2")</td>
+                    <td class="num">@fila.TotalNeto.ToString("N2")</td>
+                </tr>
+            }
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>Total general</td>
+                <td class="num">@Model.Filas.Sum(f => f.Empleados)</td>
+                <td class="num">@Model.Filas.Sum(f => f.TotalIngresos).ToString("N2")</td>
+                <td class="num">@Model.Filas.Sum(f => f.TotalDeducciones).ToString("N2")</td>
+                <td class="num">@Model.Filas.Sum(f => f.TotalNeto).ToString("N2")</td>
+            </tr>
+        </tfoot>
+    </table>
+}

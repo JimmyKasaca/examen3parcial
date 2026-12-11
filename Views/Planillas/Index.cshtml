@@ -1,0 +1,34 @@
+@model List<Planilla>
+@{
+    ViewData["Title"] = "Planillas";
+    var puedeGenerar = User.IsInRole(Roles.Administrador) || User.IsInRole(Roles.Planillero);
+}
+<h1>Planillas</h1>
+@if (puedeGenerar)
+{
+    <form asp-action="Generar" method="post" class="formulario enlinea">
+        <label>Anio <input name="anio" type="number" step="1" value="2026" required /></label>
+        <label>Mes <input name="mes" type="number" step="1" min="1" max="12" required /></label>
+        <button type="submit">Generar planilla</button>
+    </form>
+}
+<table>
+    <thead>
+        <tr><th>#</th><th>Periodo</th><th>Estado</th><th class="num">Empleados</th><th class="num">Total ingresos</th><th class="num">Total deducciones</th><th class="num">Total neto</th><th></th></tr>
+    </thead>
+    <tbody>
+        @foreach (var planilla in Model)
+        {
+            <tr>
+                <td>@planilla.Id</td>
+                <td>@planilla.Periodo</td>
+                <td><span class="estado @planilla.Estado.ToString().ToLowerInvariant()">@planilla.Estado</span></td>
+                <td class="num">@planilla.Detalles.Count</td>
+                <td class="num">@planilla.TotalIngresos.ToString("N2")</td>
+                <td class="num">@planilla.TotalDeducciones.ToString("N2")</td>
+                <td class="num">@planilla.TotalNeto.ToString("N2")</td>
+                <td><a asp-action="Details" asp-route-id="@planilla.Id">Ver detalle</a></td>
+            </tr>
+        }
+    </tbody>
+</table>

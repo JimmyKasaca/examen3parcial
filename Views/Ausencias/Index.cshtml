@@ -1,0 +1,49 @@
+@model List<Ausencia>
+@{
+    ViewData["Title"] = "Ausencias";
+    var empleados = (List<Empleado>)ViewBag.Empleados;
+    var puedeRegistrar = User.IsInRole(Roles.Administrador) || User.IsInRole(Roles.Planillero);
+}
+<h1>Ausencias</h1>
+@if (puedeRegistrar)
+{
+    <form asp-action="Create" method="post" class="formulario enlinea">
+        <label>Empleado
+            <select name="empleadoId">
+                @foreach (var e in empleados)
+                {
+                    <option value="@e.Id">@e.Codigo - @e.Nombre</option>
+                }
+            </select>
+        </label>
+        <label>Fecha <input name="fecha" type="date" required /></label>
+        <label>Dias <input name="dias" type="number" step="1" min="1" max="30" required /></label>
+        <label class="casilla"><input name="conGoce" type="checkbox" value="true" /> Con goce de salario</label>
+        <button type="submit">Registrar</button>
+    </form>
+}
+<p class="nota">Las ausencias sin goce reducen los dias trabajados del mes de la fecha.</p>
+<table>
+    <thead>
+        <tr><th>Fecha</th><th>Empleado</th><th class="num">Dias</th><th>Con goce</th><th></th></tr>
+    </thead>
+    <tbody>
+        @foreach (var registro in Model)
+        {
+            <tr>
+                <td>@registro.Fecha.ToString("dd/MM/yyyy")</td>
+                <td>@registro.Empleado?.Codigo - @registro.Empleado?.Nombre</td>
+                <td class="num">@registro.Dias</td>
+                <td>@(registro.ConGoce ? "Si" : "No")</td>
+                <td class="acciones">
+                    @if (puedeRegistrar)
+                    {
+                        <form asp-action="Delete" asp-route-id="@registro.Id" method="post">
+                            <button type="submit" class="secundario">Eliminar</button>
+                        </form>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

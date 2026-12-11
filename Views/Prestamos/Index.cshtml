@@ -1,0 +1,42 @@
+@model List<Prestamo>
+@{
+    ViewData["Title"] = "Prestamos";
+    var empleados = (List<Empleado>)ViewBag.Empleados;
+}
+<h1>Prestamos</h1>
+@if (User.IsInRole(Roles.Administrador))
+{
+    <form asp-action="Create" method="post" class="formulario enlinea">
+        <label>Empleado
+            <select name="empleadoId">
+                @foreach (var e in empleados)
+                {
+                    <option value="@e.Id">@e.Codigo - @e.Nombre</option>
+                }
+            </select>
+        </label>
+        <label>Descripcion <input name="descripcion" type="text" maxlength="120" /></label>
+        <label>Monto (L) <input name="monto" type="number" step="0.01" min="0.01" required /></label>
+        <label>Cuota mensual (L) <input name="cuota" type="number" step="0.01" min="0.01" required /></label>
+        <button type="submit">Registrar</button>
+    </form>
+}
+<p class="nota">La cuota se descuenta en cada planilla; el saldo baja cuando la planilla se paga.</p>
+<table>
+    <thead>
+        <tr><th>#</th><th>Empleado</th><th>Descripcion</th><th class="num">Monto original</th><th class="num">Cuota mensual</th><th class="num">Saldo pendiente</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var prestamo in Model)
+        {
+            <tr>
+                <td>@prestamo.Id</td>
+                <td>@prestamo.Empleado?.Codigo - @prestamo.Empleado?.Nombre</td>
+                <td>@prestamo.Descripcion</td>
+                <td class="num">@prestamo.MontoOriginal.ToString("N2")</td>
+                <td class="num">@prestamo.CuotaMensual.ToString("N2")</td>
+                <td class="num">@prestamo.SaldoPendiente.ToString("N2")</td>
+            </tr>
+        }
+    </tbody>
+</table>

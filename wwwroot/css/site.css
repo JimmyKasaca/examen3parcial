@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 15px; color: #1f2933; background: #f4f6f8; }
+header { display: flex; align-items: center; gap: 18px; padding: 10px 20px; background: #12355b; color: #fff; flex-wrap: wrap; }
+header a { color: #fff; text-decoration: none; }
+header .marca { font-weight: 700; font-size: 17px; }
+header nav { display: flex; gap: 14px; flex-wrap: wrap; flex: 1; }
+header nav a:hover { text-decoration: underline; }
+header .sesion { display: flex; align-items: center; gap: 10px; margin: 0; }
+main { padding: 20px; max-width: 1500px; margin: 0 auto; }
+h1 { font-size: 24px; margin: 0 0 14px; }
+h2 { font-size: 18px; margin: 26px 0 10px; }
+table { border-collapse: collapse; width: 100%; background: #fff; }
+table.angosta { width: auto; min-width: 420px; }
+th, td { padding: 7px 10px; border-bottom: 1px solid #dde3ea; text-align: left; vertical-align: middle; }
+th { background: #e8edf3; font-weight: 600; }
+tfoot td { font-weight: 700; background: #f0f3f7; }
+.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.compacta th, table.compacta td { padding: 5px 7px; font-size: 13px; }
+.tabla-ancha { overflow-x: auto; }
+.formulario { background: #fff; padding: 14px; margin-bottom: 14px; border: 1px solid #dde3ea; }
+.formulario.angosto { max-width: 460px; display: flex; flex-direction: column; gap: 6px; }
+.formulario.enlinea { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.formulario.enlinea label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+.formulario.enlinea label.casilla { flex-direction: row; align-items: center; }
+input, select { padding: 6px 8px; border: 1px solid #b6c0cc; font-size: 14px; font-family: inherit; }
+input[type=checkbox] { width: 16px; height: 16px; }
+button, .boton { padding: 7px 14px; border: 0; background: #12355b; color: #fff; font-size: 14px; cursor: pointer; text-decoration: none; display: inline-block; }
+button.secundario { background: #5b6b7c; padding: 4px 10px; font-size: 13px; }
+button.peligro { background: #a12a2a; }
+.acciones { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+td.acciones { margin: 0; }
+.acciones form { margin: 0; }
+.aviso { padding: 10px 14px; margin-bottom: 14px; border-left: 4px solid; background: #fff; }
+.aviso.exito { border-color: #2a7d4f; }
+.aviso.error { border-color: #a12a2a; color: #7a1f1f; }
+.aviso.error:empty, .validation-summary-valid { display: none; }
+.aviso ul { margin: 0; padding-left: 18px; }
+.nota { color: #52606d; font-size: 13px; }
+.estado { padding: 2px 8px; font-size: 12px; font-weight: 600; background: #dde3ea; }
+.estado.borrador { background: #fde9b8; }
+.estado.aprobada { background: #cfe3fb; }
+.estado.pagada { background: #cdebd8; }
+.estado.anulada { background: #f3cccc; }
+.tarjetas { display: flex; gap: 14px; flex-wrap: wrap; }
+.tarjeta { background: #fff; border: 1px solid #dde3ea; padding: 12px 16px; min-width: 200px; display: flex; flex-direction: column; gap: 4px; }
+.tarjeta strong { font-size: 24px; }
+.fila-form { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }

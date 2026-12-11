@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Nomina UNICAH</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header>
+        <a class="marca" asp-controller="Home" asp-action="Index">Nomina UNICAH</a>
+        @if (User.Identity?.IsAuthenticated == true)
+        {
+            <nav>
+                <a asp-controller="Empleados" asp-action="Index">Empleados</a>
+                <a asp-controller="HorasExtra" asp-action="Index">Horas extra</a>
+                <a asp-controller="Ausencias" asp-action="Index">Ausencias</a>
+                <a asp-controller="Prestamos" asp-action="Index">Prestamos</a>
+                <a asp-controller="Ajustes" asp-action="Index">Ajustes</a>
+                <a asp-controller="Planillas" asp-action="Index">Planillas</a>
+                <a asp-controller="Reportes" asp-action="Departamentos">Reporte</a>
+                <a asp-controller="Parametros" asp-action="Index">Parametros</a>
+            </nav>
+            <form asp-controller="Account" asp-action="Logout" method="post" class="sesion">
+                <span>@User.Identity.Name</span>
+                <button type="submit" class="secundario">Salir</button>
+            </form>
+        }
+    </header>
+    <main>
+        @if (TempData["Exito"] is string exito)
+        {
+            <div class="aviso exito">@exito</div>
+        }
+        @if (TempData["Error"] is string error)
+        {
+            <div class="aviso error">@error</div>
+        }
+        @RenderBody()
+    </main>
+</body>
+</html>
